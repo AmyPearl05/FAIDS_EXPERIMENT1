@@ -1,0 +1,8 @@
+[
+  {"id": 1, "email": "ananya.rao@example.test", "phone": "000-000-0001", "address": {"city": "Hyderabad"}, "company": {"name": "Campus Sample Co."}},
+  {"id": 2, "email": "arjun.mehta@example.test", "phone": "000-000-0002", "address": {"city": "Pune"}, "company": {"name": "Learning Labs"}},
+  {"id": 3, "email": "diya.nair@example.test", "phone": "000-000-0003", "address": {"city": "Kochi"}, "company": {"name": "Data Practice Group"}},
+  {"id": 4, "email": "kabir.shah@example.test", "phone": "000-000-0004", "address": {"city": "Mumbai"}, "company": {"name": "Student Analytics"}},
+  {"id": 5, "email": "meera.iyer@example.test", "phone": "000-000-0005", "address": {"city": "Chennai"}, "company": {"name": "Open Learning"}},
+  {"id": 6, "email": "rohan.das@example.test", "phone": "000-000-0006", "address": {"city": "Delhi"}, "company": {"name": "Practice Systems"}}
+]
